@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 align="center">Search Bus</h1>
+    <hr />
+    <form action="success.html" method="post">
+        <table border="1" cellpadding="5" align="center">
+            <tr>
+                <td>Source</td>
+                <td>Destination</td>
+                <td>Date</td>
+                <td>Seats</td>
+                <td>Type</td>
+                <td>Single Lady</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="text" name="source" id="source" required />
+                </td>
+                <td>
+                    <input type="text" name="destination" id="destination" required />
+                </td>
+                <td>
+                    <input type="date" name="date" id="date" required />
+                </td>
+                <td>
+                    <select name="seats" id="seats" required>
+                        <option value="">Select</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                    </select>
+                </td>
+                <td>
+                    <input type="radio" name="bus_type" value="1" /> AC <br>
+                    <input type="radio" name="bus_type" value="2" /> Non AC <br>
+                    <input type="radio" name="bus_type" value="3" /> Sleeper <br>
+                    <input type="radio" name="bus_type" value="4" /> AC Sleeper <br>
+                </td>
+                <td>
+                    <input type="checkbox" name="single_lady" value="1">
+                </td>
+                <td>
+                    <input type="submit" name="submit" id="submit" value="Search">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

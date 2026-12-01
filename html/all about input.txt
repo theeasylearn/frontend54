@@ -1,18 +1,21 @@
-how we can accept input from user in html?
-to accept input form users, we use input related tags in html. bacically there are 2 types of input
-
+how we can accept input from user using html?
+to accept input form users, we use input related tags in html. 
+there are 2 types of input
 Types of input 
     1) text 
         type of text input 
             1) single line input 
                 email,password,mobile,name,city,pincode,amount are some example of single line input 
             2) multiline input 
-                address, email content, feedback are some example of multiline input 
+                address, email content, user's feedback are some example of multiline input 
             3) choice based input 
-                radio button, checkbox, select(single & multiselect), 
+                user select one or more values 
+                radio button (single item selection), checkbox (multi item selection), select(single item selection & multiselect multi item selection), 
+                example 
                 gender, hobbies, country,language,
             4) buttons 
                 submit, button, reset button 
+
     2) binary(file)
         photo,document,zip etc (any type of file)
 
