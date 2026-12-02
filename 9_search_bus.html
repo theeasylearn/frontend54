@@ -43,13 +43,18 @@
                     </select>
                 </td>
                 <td>
-                    <input type="radio" name="bus_type" value="1" /> AC <br>
-                    <input type="radio" name="bus_type" value="2" /> Non AC <br>
-                    <input type="radio" name="bus_type" value="3" /> Sleeper <br>
-                    <input type="radio" name="bus_type" value="4" /> AC Sleeper <br>
+                    <label for="ac">
+                        <input id="ac" type="radio" name="bus_type" value="1" /> AC</label> <br>
+                    <label for="non_ac">
+                        <input id="non_ac" type="radio" name="bus_type" value="2" /> Non AC</label> <br>
+                    <label for="sleeper">
+                        <input id="sleeper" type="radio" name="bus_type" value="3" /> Sleeper</label> <br>
+                    <label for="ac_sleeper">
+                        <input id="ac_sleeper" type="radio" name="bus_type" value="4" /> AC Sleeper</label> <br>
                 </td>
                 <td>
-                    <input type="checkbox" name="single_lady" value="1">
+                    <label for="single_lady">
+                        <input id="single_lady" type="checkbox" name="single_lady" value="1"></label>
                 </td>
                 <td>
                     <input type="submit" name="submit" id="submit" value="Search">
