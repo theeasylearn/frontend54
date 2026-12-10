@@ -1,0 +1,36 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.871
+MERN Stack is a popular combination of four
+technologies used to build modern web
+applications.
+
+00:00:06.871 --> 00:00:12.257
+MERN stands for MongoDB, Express, React, and
+Node.js.
+
+00:00:12.257 --> 00:00:20.783
+MongoDB stores application data, such as
+customer details, products, and orders, in
+documents.
+
+00:00:20.783 --> 00:00:27.196
+Express helps developers create server routes
+and APIs for handling requests.
+
+00:00:27.196 --> 00:00:33.581
+React builds interactive user interfaces that
+users see and operate in their browsers.
+
+00:00:33.581 --> 00:00:39.428
+Node.js runs JavaScript on the server and
+handles backend operations.
+
+00:00:39.428 --> 00:00:46.275
+Together, these technologies allow developers to
+use JavaScript throughout an entire application.
+
+00:00:46.275 --> 00:00:55.483
+For example, an online shopping website can use
+MERN to display products, manage accounts, and
+process customer orders.
