@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example of dialog box</h1>
+    <hr/>
+    <button type="button" onclick="showDialog()">Show Course Detail</button>
+    <dialog id="mydialog">
+        <h2>Course Information</h2>
+        <p><b>Python</b></p>
+        <p>Duration : 3 months</p>
+        <p>Fees : 7500</p>
+        <form  method="dialog">
+            <button>Close</button>
+        </form>
+    </dialog>
+    <script>
+        function showDialog()
+        {
+            document.getElementById('mydialog').showModal()
+        }
+    </script>
+</body>
+</html>
