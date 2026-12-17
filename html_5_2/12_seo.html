@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Microdata Example</title>
+</head>
+<body>
+    <div itemscope itemtype="https://schema.org/Product">
+        <h2 itemprop="name">Samsung Galaxy S24</h2>
+        <img itemprop="image" src="mobile.jpg" width="200"
+             alt="Samsung Galaxy S24">
+        <p itemprop="description">
+            Smartphone with 8GB RAM, 256GB storage
+            and AMOLED display.
+        </p>
+        <p>
+            Brand: <span itemprop="brand">Samsung</span>
+        </p>
+
+        <div itemprop="offers" itemscope
+             itemtype="https://schema.org/Offer">
+
+            <p>
+                Price: ₹<span itemprop="price">59999</span>
+            </p>
+
+            <meta itemprop="priceCurrency" content="INR">
+
+            <p>
+                Availability:
+                <link itemprop="availability"
+                      href="https://schema.org/InStock">
+                In Stock
+            </p>
+
+        </div>
+    </div>
+</body>
+</html>
