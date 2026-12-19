@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * /* css will be applied to all tag */
+        {
+            margin:0px;
+            padding:0px;
+            letter-spacing: 1px;
+            line-height: 150%;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color:brown
+        }
+
+        /* following style will be applied to  h1 , h2, h3, h4, h5, h6  */
+        h1 , h2, h3, h4, h5, h6 
+        {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color:blue
+        }
+        
+        h1 
+        {
+            text-transform: uppercase;
+        }
+        /* select tag using parent tag */
+        article>header
+        {
+            background-color: bisque;
+            color:brown;
+        }
+        body>header 
+        {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+     <header>
+        <h1>example of internal style sheet</h1>
+        <h2>universal selector</h2>
+     </header>
+     <article>
+        <header>
+                1st article
+        </header>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error sed quas architecto dolorem unde iure repellat voluptate repellendus deserunt quibusdam nisi quod maiores, adipisci rerum, vel illum necessitatibus reiciendis recusandae corporis sequi illo. Labore modi quisquam aspernatur amet ratione dicta nobis provident rerum rem ad vitae quas error ex libero, nam ea quae explicabo perspiciatis quam earum blanditiis id? Architecto illum quo numquam dolore eveniet enim molestiae saepe recusandae libero nostrum, fugiat, nobis aliquam laboriosam dignissimos et quaerat. Debitis, porro modi iusto totam sunt expedita dolorum. Deleniti quasi ex temporibus, illum, reiciendis magnam nam pariatur doloribus asperiores repudiandae sunt eveniet?</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa voluptate cum beatae eaque pariatur amet quibusdam! Explicabo dolore amet necessitatibus, quam repudiandae aperiam voluptates tenetur rerum qui ducimus hic officiis impedit repellat, error sequi voluptatum animi perferendis neque, quo temporibus quis architecto quaerat. Necessitatibus repudiandae harum nemo. Ex praesentium impedit neque rem, vero cum dolore sit. Cupiditate est eaque saepe itaque, tempora soluta earum porro, quisquam praesentium, exercitationem fugiat omnis molestias expedita? Veritatis molestias laborum aliquam. Consectetur, labore aspernatur cum optio unde amet nam aut quibusdam sequi sunt reiciendis temporibus dolores blanditiis dolor enim eligendi maiores rerum ipsum autem!</p>
+        <footer>Written by : Team Frontend 54</footer>
+     </article>
+      <article>
+        <header>
+                2nd article
+        </header>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error sed quas architecto dolorem unde iure repellat voluptate repellendus deserunt quibusdam nisi quod maiores, adipisci rerum, vel illum necessitatibus reiciendis recusandae corporis sequi illo. Labore modi quisquam aspernatur amet ratione dicta nobis provident rerum rem ad vitae quas error ex libero, nam ea quae explicabo perspiciatis quam earum blanditiis id? Architecto illum quo numquam dolore eveniet enim molestiae saepe recusandae libero nostrum, fugiat, nobis aliquam laboriosam dignissimos et quaerat. Debitis, porro modi iusto totam sunt expedita dolorum. Deleniti quasi ex temporibus, illum, reiciendis magnam nam pariatur doloribus asperiores repudiandae sunt eveniet?</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Inventore culpa voluptate cum beatae eaque pariatur amet quibusdam! Explicabo dolore amet necessitatibus, quam repudiandae aperiam voluptates tenetur rerum qui ducimus hic officiis impedit repellat, error sequi voluptatum animi perferendis neque, quo temporibus quis architecto quaerat. Necessitatibus repudiandae harum nemo. Ex praesentium impedit neque rem, vero cum dolore sit. Cupiditate est eaque saepe itaque, tempora soluta earum porro, quisquam praesentium, exercitationem fugiat omnis molestias expedita? Veritatis molestias laborum aliquam. Consectetur, labore aspernatur cum optio unde amet nam aut quibusdam sequi sunt reiciendis temporibus dolores blanditiis dolor enim eligendi maiores rerum ipsum autem!</p>
+        <footer>Written by : Team Frontend 54</footer>
+     </article>
+</body>
+</html>
