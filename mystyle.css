@@ -14,3 +14,29 @@ h1
 {
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
+/* class selector style */
+.foreign
+{
+    background-color: beige;
+    color:brown;
+    border:2px solid brown;
+    font-family: 'Courier New', Courier, monospace;
+}
+.indian 
+{
+    background-color:cadetblue;
+    color:white;
+    border: 2px solid blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.highlight
+{
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 36px;
+}
+.shadow 
+{
+    text-shadow: 10px 10px 7px yellow;
+}
