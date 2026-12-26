@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- internal style -->
+    <style>
+        * {
+            margin: 0px;
+        }
+
+        #site-header {
+            background-color: aliceblue;
+            color: blue;
+            border-bottom: 2px solid blue;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            position: sticky;
+            left: 0px;
+            top: 0px;
+            margin-bottom: 20px;
+        }
+
+        #site-header>h1 {
+            text-align: center;
+        }
+
+        #site-footer {
+            background-color: black;
+            color: white;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            position: sticky;
+            left: 0px;
+            bottom: 0px;
+            margin-top: 20px;
+        }
+
+        #main-content {
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+
+        #main-content>p {
+            margin-bottom: 10px;
+            text-align: justify;
+            text-indent: 50px;
+            letter-spacing: 1px;
+            font-size: large;
+        }
+
+        /* select 1st paragraph of main-content */
+        #main-content p:first-of-type {
+            font-weight: bold;
+            text-transform: uppercase;
+            line-height: 150%;
+        }
+
+        /* select last paragraph of main-content */
+        #main-content p:last-of-type {
+            font-style: italic;
+            color: gray;
+        }
+
+        /* select each even paragraph of main-content */
+        #main-content>p:nth-of-type(even) {
+            color: red;
+        }
+
+        /* select h2 just before main content */
+        h2:has(+ #main-content) {
+            text-align: center;
+            color: brown;
+            text-decoration: underline;
+        }
+        
+        /* select h2 just after main content */
+        #main-content+h2 {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="site-header">
+        <h1>THE EASYLEARN ACADEMY</h1>
+    </header>
+    <h2>Story behind success</h2>
+    <main id="main-content">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, cupiditate porro atque commodi eveniet
+            repudiandae dolor minima quis, distinctio culpa dolore nam aliquam iusto tempora cumque iure totam error
+            modi praesentium adipisci esse eius optio! Consequuntur cupiditate corrupti cum labore commodi. Corrupti
+            laborum cumque aliquid consequuntur quia? Illo sunt modi cumque animi dolorem tempora natus amet quae et
+            temporibus, sint impedit quam dicta quasi autem eveniet, quidem nostrum tempore. Earum praesentium
+            dignissimos eveniet illo, quisquam labore modi, sint porro provident autem expedita voluptas fugiat,
+            corporis tenetur tempore repudiandae delectus beatae veritatis officiis sit quod? Facilis possimus corrupti
+            iusto qui eaque.</p>
+    </main>
+    <h2>Story behind success</h2>
+    <footer id="site-footer">
+        <p>Developed By : The easylearn academy</p>
+    </footer>
+</body>
+
+</html>
