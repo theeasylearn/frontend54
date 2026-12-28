@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            border: 1px solid black;
+            background-color: aliceblue;
+        }
+
+        /* class selctor style */
+        .small {
+            height: 100px;
+            width: 100px;
+        }
+
+        .medium {
+            height: 150px;
+            width: 150px;
+        }
+
+        .large {
+            height: 200px;
+            width: 200px;
+        }
+
+        .circle {
+            border-radius: 100%;
+        }
+
+        /* display image within parent dimension  */
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="small">1</div>
+    <div class="medium">
+        <img src="world.png" />
+    </div>
+    <div class="large circle">
+        <img src="world.png" />
+    </div>
+    
+</body>
+
+</html>
