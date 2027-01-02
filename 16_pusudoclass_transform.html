@@ -1,29 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        *
-        {
+        * {
             margin: 0px;
             padding: 0px;
             letter-spacing: 1px;
             box-sizing: border-box;
         }
-        ul 
-        {
-            width:100%;
+
+        ul {
+            width: 100%;
             display: flex;
             list-style-type: none;
             background-color: antiquewhite;
-            padding:20px 0px;
+            padding: 30px 0px;
             justify-content: space-around;
         }
-        
+
+        /* pseudo classes */
+        a:link {
+            background-color: brown;
+            color: white;
+            text-transform: uppercase;
+            border: 1px solid black;
+            padding: 10px 20px;
+            display: inline-block;
+            transition-duration: 1000ms;
+            transition-delay: 300ms;
+            transition-timing-function: ease;
+        }
+
+        a:visited {
+            color: white;
+        }
+
+        a:hover {
+            background-color: gainsboro;
+            color: black;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+            transform: scale(1.5,1.5) rotate(180deg);
+            
+        }
+
+        a:active {
+            background-color: blueviolet;
+            border: 2px solid yellow;
+        }
     </style>
 </head>
+
 <body>
     <ul>
         <li>
@@ -43,4 +73,5 @@
         </li>
     </ul>
 </body>
+
 </html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #div1 {
+            height: 200px;
+            width: 200px;
+            background-color: blue;
+
+        }
+
+        #div1:hover {
+            animation-name: change_shape_color;
+            animation-duration: 3000ms;
+            animation-timing-function: ease;
+        }
+
+        @keyframes change_shape_color {
+            25% {
+                border-radius: 25%;
+                background-color: #00BF40;
+                height: 225px;
+                width: 225px;
+            }
+
+            50% {
+                border-radius: 50%;
+                background-color: #008080;
+                height: 250px;
+                width: 250px
+            }
+            
+            75% {
+                border-radius: 75%;
+                background-color: #0040BF;
+                height: 275px;
+                width: 275px;
+        
+            }
+
+            100% {
+                border-radius: 100%;
+                background-color: blue;
+                height: 350px;
+                width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Animation</h1>
+    <div id="div1"></div>
+</body>
+
+</html>
